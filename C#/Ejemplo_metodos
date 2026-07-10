@@ -101,7 +101,7 @@
             if (!string.IsNullOrEmpty(estudiantes[i, 0]))
             {
                 Console.WriteLine(estudiantes[i, 0] + "\t" +
-                    estudiantes[i, 1] + "\t" + estudiantes[2, i]);
+                    estudiantes[i, 1] + "\t" + estudiantes[i, 2]);
             }
         }
     }// Método Actualizar
